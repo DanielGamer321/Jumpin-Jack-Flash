@@ -21,5 +21,5 @@ public class InitEntities {
 
     public static final RegistryObject<EntityType<JJFSpitEntity>> JJF_SPIT = ENTITIES.register("jjf_spit",
             () -> EntityType.Builder.<JJFSpitEntity>of(JJFSpitEntity::new, EntityClassification.MISC).sized(0.0625F, 0.0625F).clientTrackingRange(4).updateInterval(10)
-                    .build(new ResourceLocation(JojoMod.MOD_ID, "jjf_spit").toString()));
+                    .build(new ResourceLocation(RotpExtraAddon.MOD_ID, "jjf_spit").toString()));
 }
