@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.danielgamer321.rotp_jjf.mixin",
+  "refmap": "mixins.rotp_jjf.refmap.json",
+  "minVersion": "0.8",
+  "mixins": [
+    "EntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

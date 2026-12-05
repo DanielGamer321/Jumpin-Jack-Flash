@@ -1,0 +1,38 @@
+modLoader="javafml" 
+loaderVersion="[36,)" 
+license="GNU GPL v3.0"
+[[mods]] 
+modId="rotp_jjf" 
+version="${file.jarVersion}" 
+displayName="RotP Jumpin Jack Flash Stand" 
+logoFile="examplemod.png" 
+authors="DanielGamer321, StandoByte" 
+description='''
+An addon for Ripples of the Past mod, adding a new Stand - Tutorial Stand.
+'''
+# A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
+[[dependencies.rotp_tutorial]] #optional
+    # the modid of the dependency
+    modId="forge" #mandatory
+    # Does this dependency have to exist - if not, ordering below must be specified
+    mandatory=true #mandatory
+    # The version range of the dependency
+    versionRange="[36,)" #mandatory
+    # An ordering relationship for the dependency - BEFORE or AFTER required if the relationship is not mandatory
+    ordering="NONE"
+    # Side this dependency is applied on - BOTH, CLIENT or SERVER
+    side="BOTH"
+# Here's another dependency
+[[dependencies.rotp_tutorial]]
+    modId="minecraft"
+    mandatory=true
+# This version range declares a minimum of the current minecraft version up to but not including the next major version
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.rotp_tutorial]]
+    modId="jojo"
+    mandatory=true
+    versionRange="[0.2.2,0.3)"
+    ordering="AFTER"
+    side="BOTH"
